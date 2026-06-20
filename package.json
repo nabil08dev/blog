@@ -1,0 +1,33 @@
+{
+  "name": "blog-app",
+  "version": "1.0.0",
+  "description": "A clean, dependable Blog API with JSON file storage",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "lint": "eslint .",
+    "format": "prettier -w ."
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "mongoose": "^8.17.1",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "eslint": "^8.52.0",
+    "nodemon": "^3.0.1",
+    "prettier": "^3.0.3"
+  },
+  "keywords": [
+    "blog",
+    "api",
+    "express",
+    "json"
+  ],
+  "author": "Blog App Team",
+  "license": "MIT"
+}
+
